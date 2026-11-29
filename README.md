@@ -13,8 +13,8 @@ qui traverse les données comme on traverse les rues."_
 
 **That Sportsperson** est une application hybride entre galerie, carte
 interactive et moteur IA.
-Elle te permet de te promener dans un **carousel de perspectives**, une
-**collection de photos**, ou un **quartier virtuel**, où chaque donnée est
+Elle te permet de te promener dans un **carousel de perspectives du quartier**, un carousel de photos des gens du quartier, ou une
+**collection de photos**, où chaque donnée est
 une histoire, chaque image une intention, chaque coordonnée GPS une
 possibilité.
 
