@@ -30,7 +30,7 @@ absentes — mais toujours porteuses de sens.
 interactions.
 - **🧠 Paramètres IA** : coordonnées GPS de magasins, jobs potentiels,
 lieux d’intérêt — utilisés pour générer des suggestions et des croisements.
-- **🔄 Croisement de données** : une base unique, des tables multiples —
+- **🔄 Croisement de données** : tu fais des sondages dans ton quartier, une base unique, des tables multiples —
 les données se rencontrent, se répondent, se transforment.
 
 ---
