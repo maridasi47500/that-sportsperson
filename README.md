@@ -2,6 +2,8 @@
 yes
 # 🏋️‍♀️🏈 That Sportsperson — Galerie de Perspectives Urbaines
 
+- des gens font le projet , sport ensemble
+
 > _"Tu marches dans ton quartier, mais dans l’application, tu explores des
 villes entières.
 Tu vois des visages, des âges, des humeurs. Tu es ce sportsperson — celui
